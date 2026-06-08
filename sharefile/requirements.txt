@@ -1,0 +1,20 @@
+# --- Streamlit Giao diện ---
+streamlit>=1.35.0
+
+# --- Google Gemini API (SDK mới nhất) ---
+google-genai>=0.1.1
+
+# --- Xử lý Vector & Tìm kiếm tri thức ---
+faiss-cpu>=1.8.0
+
+# --- Xử lý dữ liệu cấu trúc & Parquet ---
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=12.0.0
+
+# --- Đọc và bóc tách các định dạng file ---
+pypdf>=4.0.0
+python-docx>=1.1.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+openpyxl>=3.1.0
